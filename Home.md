@@ -88,7 +88,8 @@ await mdmv(websocket,0.2,False,0.1,0.1,300,-22.5)
 ```
 
 # change model color
-`TintArtM(websocket,r,g,b,a,tintall,num,exactarray,conarray,tagexactarray,tagconarray)`
+`TintArtM(websocket,r,g,b,a,tintall,num,exactarray,conarray,tagexactarray,tagconarray)`<br/>
+tintall is a bool that checks is you want to color all art meshes, if True all settings that aren't rgb and alpha can be left as "", if False you need to define those slots using mesh information you get from [listArtM](https://github.com/mlo40/VsPyYt/wiki#list-and-get-data-of-all-art-meshes-in-model)<br/>
 data the function handles [page](https://github.com/DenchiSoft/VTubeStudio#tint-artmeshes-with-color)
 ```
 await TintArtM(websocket,255,150,0,255,True,"","","","","")
