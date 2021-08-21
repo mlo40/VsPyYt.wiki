@@ -57,6 +57,11 @@ print(mdids)
 
 # change current model
 `mdch(websocket,mdid)`
+this function loads a new model when called note you need to get a id first using [getmd](https://github.com/mlo40/VsPyYt/wiki#get-current-models-information) or [listvtsmodel](https://github.com/mlo40/VsPyYt/wiki#list-models)<br/>
+how to use
+```
+mdch(websocket,"a5a3mjka3ja3jj3jjj3")
+```
 
 # list and get data of all art meshes in model
 `listArtM(websocket,mdid)`
