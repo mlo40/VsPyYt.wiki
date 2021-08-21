@@ -49,14 +49,13 @@ md = listvtsmodel(websocket)
 statistic = md["data"]["numberOfModels"]
 mdnames = md["data"]["availableModels"]["modelName"]
 mdids = md["data"]["availableModels"]["modelID"]
-availableModels
 print(statistic)
 print(mdnames)
 print(mdids)
 ```
 
 # change current model
-`mdch(websocket,mdid)`
+`mdch(websocket,modelid)`
 this function loads a new model when called note you need to get a id first using [getmd](https://github.com/mlo40/VsPyYt/wiki#get-current-models-information) or [listvtsmodel](https://github.com/mlo40/VsPyYt/wiki#list-models)<br/>
 how to use
 ```
@@ -64,7 +63,21 @@ mdch(websocket,"a5a3mjka3ja3jj3jjj3")
 ```
 
 # list and get data of all art meshes in model
-`listArtM(websocket,mdid)`
+`listArtM(websocket,modeldid)`<br/>
+if you use this the console will print out data about all artmeshes in a loaded model
+you can also do the code below to get specific data<br/>
+data the function handels [page](https://github.com/DenchiSoft/VTubeStudio#requesting-list-of-artmeshes-in-current-model)<br/>
+```
+md = listArtM(websocket,modeldid)
+meshnamenumber = md["data"]["numberOfArtMeshNames"]
+meshtagnumber = md["data"]["numberOfArtMeshTags"]
+artMeshNames = md["data"]["artMeshNames"]
+artMeshTags = md["data"]["= md["data"]["artMeshNames"]"]
+print(meshnamenumber )
+print(meshtagnumber )
+print(artMeshNames )
+print(artMeshTags )
+```
 
 # move model
 `mdmv(websocket,time,revelance,xp,yp,rot,size)`
