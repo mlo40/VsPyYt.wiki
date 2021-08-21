@@ -38,6 +38,19 @@ print(models)
 
 # list models
 `listvtsmodel(websocket)`<br/>
+if you use this the console will print out data about all models loaded in vtube studio
+you can also do the code below to get specific data<br/>
+data thefunction sends and recives [page](https://github.com/DenchiSoft/VTubeStudio#getting-a-list-of-available-vts-models)<br/>
+```
+md = listvtsmodel(websocket)
+statistic = md["data"]["numberOfModels"]
+mdnames = md["data"]["availableModels"]["modelName"]
+mdids = md["data"]["availableModels"]["modelID"]
+availableModels
+print(statistic)
+print(mdnames)
+print(mdids)
+```
 
 # change current model
 `mdch(websocket,mdid)`
