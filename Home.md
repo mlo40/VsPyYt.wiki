@@ -6,6 +6,7 @@ quick msg never remove or change websocket in the functions
 `getmd(websocket)`<br/>
 if you use this the console will print out all information about the loaded model
 you can also do the code below to get specific data<br/>
+data the function handels [page](https://github.com/DenchiSoft/VTubeStudio#getting-the-currently-loaded-model)<br/>
 ```
 model1 = getmd(websocket)
 model1id = model1["data"]["modelID"]#note this can also be used in the other fuctions  
@@ -16,16 +17,18 @@ print(model1id)
 `getstate(websocket)`<br/>
 if you use this the console will print out all information about vtube studio
 you can also do the code below to get specific data<br/>
+data the function handels [page](https://github.com/DenchiSoft/VTubeStudio#getting-current-vts-statistics)<br/>
 ```
 stat = getstate(websocket)
 statistic = stat["data"]["uptime"]
 print(statistic)
 ```
 
-# get vtube studio directorys
+# get vtube studio directory's
 `getvtsfolder(websocket)`<br/>
 if you use this the console will print out all information about thhe vtube studio directory
 you can also do the code below to get specific data<br/>
+data the function handles [page](https://github.com/DenchiSoft/VTubeStudio#getting-list-of-vts-folders)<br/>
 ```
 stat = getstate(websocket)
 bg = stat["data"]["backgrounds"]
@@ -40,7 +43,7 @@ print(models)
 `listvtsmodel(websocket)`<br/>
 if you use this the console will print out data about all models loaded in vtube studio
 you can also do the code below to get specific data<br/>
-data thefunction sends and recives [page](https://github.com/DenchiSoft/VTubeStudio#getting-a-list-of-available-vts-models)<br/>
+data the function handels [page](https://github.com/DenchiSoft/VTubeStudio#getting-a-list-of-available-vts-models)<br/>
 ```
 md = listvtsmodel(websocket)
 statistic = md["data"]["numberOfModels"]
