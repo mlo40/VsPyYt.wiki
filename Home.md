@@ -4,8 +4,7 @@ quick msg never remove or change websocket in the functions
 
 # get current models information
 `getmd(websocket)`<br/>
-if you use this the console will print out all information about the loaded model
-you can also do the code below to get specific data<br/>
+you can use the code below to get specific data about the model<br/>
 data the function handels [page](https://github.com/DenchiSoft/VTubeStudio#getting-the-currently-loaded-model)<br/>
 ```
 model1 = await getmd(websocket)
@@ -14,14 +13,21 @@ print(model1id)
 ```
 
 # get state of vtube studio
-`getstate(websocket)`<br/>
-if you use this the console will print out all information about vtube studio
-you can also do the code below to get specific data<br/>
+`getstat(websocket)`<br/>
+you can use get stat to get statistics about your vtube studio session, example uptime(how long the program has been running)<br/>
 data the function handels [page](https://github.com/DenchiSoft/VTubeStudio#getting-current-vts-statistics)<br/>
 ```
-stat = await getstate(websocket)
+stat = await getstat(websocket)
 statistic = stat["data"]["uptime"]
 print(statistic)
+```
+
+# Get api state
+`getapi(websocket)`
+will give you relevent information about the api
+data the function handles [page](https://github.com/DenchiSoft/VTubeStudio#api-details)<br/>
+```
+print(await getapi(websocket))
 ```
 
 # get vtube studio directory's
