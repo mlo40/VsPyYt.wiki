@@ -12,7 +12,7 @@ To add custom commands you need to open token.json, in which you will find this 
 to add a command place a new line in data example 
 ```
 {
-    "authenticationkey": "ac327386dd8ef3d6f9ca0f6db5199131de3ecff3460359fbcb9f831a02595685",
+    "authenticationkey": "",
     "data": {
         "!spin": "spin(websocket,x,y,s)",
         "!reset": "mdmv(websocket,0.2,False,0,0,0,-76)",
