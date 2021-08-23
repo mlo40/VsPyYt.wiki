@@ -1,5 +1,9 @@
 quick msg never remove or change websocket in the functions
 
+List of functions
+[Get model information]()
+[Get model information]()
+
 # get current models information
 `getmd(websocket)`<br/>
 you can use the code below to get specific data about the model<br/>
