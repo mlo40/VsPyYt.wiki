@@ -21,4 +21,4 @@ to add a command place a new line in data example
     }
 }
 ```
-this will automatically work next time you run the program also the commands are python functions all available functions can be found [here](https://github.com/mlo40/VsPyYt/wiki)
+this will automatically work next time you run the program also the commands are python functions all available functions can be found [here](https://github.com/mlo40/VsPyYt/wiki/functions)
