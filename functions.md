@@ -6,7 +6,6 @@ List of functions
 + [Get Api state](https://github.com/mlo40/VsPyYt/wiki/functions#get-api-state)
 + [Get VtubeStudio directory's](https://github.com/mlo40/VsPyYt/wiki/functions#get-vtube-studio-directorys)
 + [Get List of all Models](https://github.com/mlo40/VsPyYt/wiki/functions#list-models)
-+ [Get List of all Models](https://github.com/mlo40/VsPyYt/wiki/functions#change-current-model)
 + [Change Current Model](https://github.com/mlo40/VsPyYt/wiki/functions#change-current-model)
 + [List all Current Model Art Mesh data](https://github.com/mlo40/VsPyYt/wiki/functions#list-and-get-data-of-all-art-meshes-in-model)
 + [Move Model](https://github.com/mlo40/VsPyYt/wiki/functions#move-model)
