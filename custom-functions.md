@@ -1,6 +1,6 @@
 to make custom functions just make a customfunc.py in the same directory, when ever the program starts it will check if it exists and will load it have fun and code
 
-Why make a custom function?
+Why make a custom function?<br/>
 Simple using the base commands you will only get soo far if you combine them in a new function you can do a lot more that's how I made the spin and rainbow command<br/>
 example:
 ```
