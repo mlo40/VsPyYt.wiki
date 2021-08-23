@@ -30,7 +30,7 @@ if you use this the console will print out all information about thhe vtube stud
 you can also do the code below to get specific data<br/>
 data the function handles [page](https://github.com/DenchiSoft/VTubeStudio#getting-list-of-vts-folders)<br/>
 ```
-stat = await getstate(websocket)
+stat = await getvtsfolder(websocket)
 bg = stat["data"]["backgrounds"]
 items = stat["data"]["items"]
 models = stat["data"]["models"]
@@ -46,12 +46,10 @@ you can also do the code below to get specific data<br/>
 data the function handels [page](https://github.com/DenchiSoft/VTubeStudio#getting-a-list-of-available-vts-models)<br/>
 ```
 md = await listvtsmodel(websocket)
-statistic = md["data"]["numberOfModels"]
-mdnames = md["data"]["availableModels"]["modelName"]
-mdids = md["data"]["availableModels"]["modelID"]
-print(statistic)
-print(mdnames)
-print(mdids)
+num = md['data']['numberOfModels']
+for i in range(num):
+    print(md['data']['availableModels'][i]['modelName'])
+    print(md["data"]["availableModels"][i]["modelID"])
 ```
 
 # change current model
@@ -68,15 +66,15 @@ if you use this the console will print out data about all artmeshes in a loaded 
 you can also do the code below to get specific data<br/>
 data the function handels [page](https://github.com/DenchiSoft/VTubeStudio#requesting-list-of-artmeshes-in-current-model)<br/>
 ```
-md = await listArtM(websocket,modeldid)
+md = await listArtM(websocket,"modeldid")
 meshnamenumber = md["data"]["numberOfArtMeshNames"]
 meshtagnumber = md["data"]["numberOfArtMeshTags"]
 artMeshNames = md["data"]["artMeshNames"]
-artMeshTags = md["data"]["= md["data"]["artMeshNames"]"]
-print(meshnamenumber )
-print(meshtagnumber )
-print(artMeshNames )
-print(artMeshTags )
+artMeshTags = md["data"]["artMeshTags"]
+print(meshnamenumber)
+print(meshtagnumber)
+print(artMeshNames)
+print(artMeshTags)
 ```
 
 # move model
