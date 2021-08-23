@@ -12,7 +12,7 @@ model1id = model1["data"]["modelID"]#note this can also be used in the other fuc
 print(model1id)
 ```
 
-# get state of vtube studio
+# get statistics of vtube studio
 `getstat(websocket)`<br/>
 you can use get stat to get statistics about your vtube studio session, example uptime(how long the program has been running)<br/>
 data the function handels [page](https://github.com/DenchiSoft/VTubeStudio#getting-current-vts-statistics)<br/>
