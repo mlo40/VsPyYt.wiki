@@ -1,4 +1,8 @@
 To add custom commands you need to open token.json, in which you will find this altough the program wil auto generate a load command for all models in vtube studio.
+
+For ease of editing download [notepad++](https://notepad-plus-plus.org/) and install the jstool plugin
+[guide for plugin install and use](https://www.javamadesoeasy.com/2016/12/how-to-format-json-in-notepad.html)
+
 ```
 {
     "authenticationkey": "",
