@@ -11,6 +11,20 @@ List of functions
 + [Move Model](https://github.com/mlo40/VsPyYt/wiki/functions#move-model)
 + [Change Model Color](https://github.com/mlo40/VsPyYt/wiki/functions#change-model-color)
 
+# get token and authenticate with token
+`token(websocket) and authen(websocket,authtoken)`<br/>
+the function returns a token when called<br/>
+data the function handels [page](https://github.com/DenchiSoft/VTubeStudio#authentication)<br/>
+```
+authtoken = await token(websocket)#gets token
+authen(websocket,authtoken)#uses token to authenticate session
+```
+
+# get tracking parameters
+`gettrackparam(websocket)`<br/>
+i have not used this parameter so i do not have a example<br/>
+data the function handels [page](https://github.com/DenchiSoft/VTubeStudio#requesting-list-of-available-tracking-parameters)<br/>
+
 # get current models information
 `getmd(websocket)`<br/>
 you can use the code below to get specific data about the model<br/>
@@ -53,6 +67,11 @@ print(bg)
 print(items)
 print(models)
 ```
+
+# get hotkeys
+`gethotkeys(websocket,mdid)`<br/>
+i have not used this parameter so i do not have a example<br/>
+data the function handels [page](https://github.com/DenchiSoft/VTubeStudio#requesting-list-of-hotkeys-available-in-current-or-other-vts-model)<br/>
 
 # list models
 `listvtsmodel(websocket)`<br/>
