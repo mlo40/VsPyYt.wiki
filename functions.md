@@ -2,9 +2,12 @@ quick msg never remove or change websocket in the functions
 
 List of functions
 + [Get Model Information](https://github.com/mlo40/VsPyYt/wiki/functions#get-current-models-information)
++ [Get Token and Authenticate](https://github.com/mlo40/VsPyYt/wiki/functions#get-token-and-authenticate-with-token)
++ [Get Get Traking Parameters](https://github.com/mlo40/VsPyYt/wiki/functions#get-tracking-parameters)
 + [Get VtubeStudio statistics](https://github.com/mlo40/VsPyYt/wiki/functions#get-statistics-of-vtube-studio)
 + [Get Api state](https://github.com/mlo40/VsPyYt/wiki/functions#get-api-state)
 + [Get VtubeStudio directory's](https://github.com/mlo40/VsPyYt/wiki/functions#get-vtube-studio-directorys)
++ [Get Hotkeys](https://github.com/mlo40/VsPyYt/wiki/functions#get-hotkeys)
 + [Get List of all Models](https://github.com/mlo40/VsPyYt/wiki/functions#list-models)
 + [Change Current Model](https://github.com/mlo40/VsPyYt/wiki/functions#change-current-model)
 + [List all Current Model Art Mesh data](https://github.com/mlo40/VsPyYt/wiki/functions#list-and-get-data-of-all-art-meshes-in-model)
