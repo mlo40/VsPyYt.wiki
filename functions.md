@@ -1,6 +1,6 @@
-quick msg never remove or change websocket in the functions
+Quick message: Never remove or change websocket in the functions.
 
-List of functions
+List of functions:
 + [Get Model Information](https://github.com/mlo40/VsPyYt/wiki/functions#get-current-models-information)
 + [Get Token and Authenticate](https://github.com/mlo40/VsPyYt/wiki/functions#get-token-and-authenticate-with-token)
 + [Get Get Traking Parameters](https://github.com/mlo40/VsPyYt/wiki/functions#get-tracking-parameters)
@@ -16,8 +16,8 @@ List of functions
 
 # get token and authenticate with token
 `token(websocket) and authen(websocket,authtoken)`<br/>
-the function returns a token when called<br/>
-data the function handels [page](https://github.com/DenchiSoft/VTubeStudio#authentication)<br/>
+The function returns a token when called.
+Data the function handles [page](https://github.com/DenchiSoft/VTubeStudio#authentication)<br/>
 ```
 authtoken = await token(websocket)#gets token
 authen(websocket,authtoken)#uses token to authenticate session
@@ -25,13 +25,13 @@ authen(websocket,authtoken)#uses token to authenticate session
 
 # get tracking parameters
 `gettrackparam(websocket)`<br/>
-i have not used this parameter so i do not have a example<br/>
-data the function handels [page](https://github.com/DenchiSoft/VTubeStudio#requesting-list-of-available-tracking-parameters)<br/>
+I have not used this parameter, so I do not have an example.
+Data the function handles [page](https://github.com/DenchiSoft/VTubeStudio#requesting-list-of-available-tracking-parameters)<br/>
 
 # get current models information
 `getmd(websocket)`<br/>
-you can use the code below to get specific data about the model<br/>
-data the function handels [page](https://github.com/DenchiSoft/VTubeStudio#getting-the-currently-loaded-model)<br/>
+You can use the code below to get specific data about the model.
+Data the function handles [page](https://github.com/DenchiSoft/VTubeStudio#getting-the-currently-loaded-model)<br/>
 ```
 model1 = await getmd(websocket)
 model1id = model1["data"]["modelID"]#note this can also be used in the other fuctions  
@@ -40,8 +40,8 @@ print(model1id)
 
 # get statistics of vtube studio
 `getstat(websocket)`<br/>
-you can use get stat to get statistics about your vtube studio session, example uptime(how long the program has been running)<br/>
-data the function handels [page](https://github.com/DenchiSoft/VTubeStudio#getting-current-vts-statistics)<br/>
+You can use getstat to get statistics about your VTube Studio session, for example, uptime (how long the program has been running).
+The data that the function handles can be found on this [page](https://github.com/DenchiSoft/VTubeStudio#getting-current-vts-statistics)<br/>
 ```
 stat = await getstat(websocket)
 statistic = stat["data"]["uptime"]
@@ -50,17 +50,16 @@ print(statistic)
 
 # Get api state
 `getapi(websocket)`
-will give you relevent information about the api
-data the function handles [page](https://github.com/DenchiSoft/VTubeStudio#api-details)<br/>
+This function will give you relevant information about the API. 
+The data that the function handles can be found on this [page](https://github.com/DenchiSoft/VTubeStudio#api-details)<br/>
 ```
 print(await getapi(websocket))
 ```
 
 # get vtube studio directory's
 `getvtsfolder(websocket)`<br/>
-if you use this the console will print out all information about thhe vtube studio directory
-you can also do the code below to get specific data<br/>
-data the function handles [page](https://github.com/DenchiSoft/VTubeStudio#getting-list-of-vts-folders)<br/>
+If you use this function, the console will print out all information about the VTube Studio directory. You can also use the code below to get specific data. 
+The data that the function handles can be found on this [page](https://github.com/DenchiSoft/VTubeStudio#getting-list-of-vts-folders)<br/>
 ```
 stat = await getvtsfolder(websocket)
 bg = stat["data"]["backgrounds"]
@@ -73,14 +72,13 @@ print(models)
 
 # get hotkeys
 `gethotkeys(websocket,mdid)`<br/>
-i have not used this parameter so i do not have a example<br/>
-data the function handels [page](https://github.com/DenchiSoft/VTubeStudio#requesting-list-of-hotkeys-available-in-current-or-other-vts-model)<br/>
+I have not used this parameter, so I do not have an example. 
+The data that the function handles can be found on this [page](https://github.com/DenchiSoft/VTubeStudio#requesting-list-of-hotkeys-available-in-current-or-other-vts-model)<br/>
 
 # list models
 `listvtsmodel(websocket)`<br/>
-if you use this the console will print out data about all models loaded in vtube studio
-you can also do the code below to get specific data<br/>
-data the function handels [page](https://github.com/DenchiSoft/VTubeStudio#getting-a-list-of-available-vts-models)<br/>
+If you use this function, the console will print out data about all models loaded in VTube Studio. You can also use the code below to get specific data. 
+The data that the function handles can be found on this [page](https://github.com/DenchiSoft/VTubeStudio#getting-a-list-of-available-vts-models)<br/>
 ```
 md = await listvtsmodel(websocket)
 num = md['data']['numberOfModels']
@@ -91,7 +89,7 @@ for i in range(num):
 
 # change current model
 `mdch(websocket,modelid)`
-this function loads a new model when called note you need to get a id first using [getmd](https://github.com/mlo40/VsPyYt/wiki#get-current-models-information) or [listvtsmodel](https://github.com/mlo40/VsPyYt/wiki#list-models)<br/>
+This function loads a new model when called. Note that you need to get an ID first using [getmd](https://github.com/mlo40/VsPyYt/wiki#get-current-models-information) or [listvtsmodel](https://github.com/mlo40/VsPyYt/wiki#list-models)<br/>
 how to use
 ```
 await mdch(websocket,"a5a3mjka3ja3jj3jjj3")
