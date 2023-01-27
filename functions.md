@@ -9,22 +9,23 @@ List of functions:
 + [Get VtubeStudio directory's](https://github.com/mlo40/VsPyYt/wiki/functions#get-vtube-studio-directorys)
 + [Get Hotkeys](https://github.com/mlo40/VsPyYt/wiki/functions#get-hotkeys)
 + [Get List of all Models](https://github.com/mlo40/VsPyYt/wiki/functions#list-models)
++ [Get Item list](https://github.com/mlo40/VsPyYt/wiki/functions#get-item-list)
++ [Get Expression State](https://github.com/mlo40/VsPyYt/wiki/functions#get-expression-state)
++ [Get scene lighting overlay color](https://github.com/mlo40/VsPyYt/wiki/functions#get-scene-lighting-overlay-color)
 + [Change Current Model](https://github.com/mlo40/VsPyYt/wiki/functions#change-current-model)
 + [List all Current Model Art Mesh data](https://github.com/mlo40/VsPyYt/wiki/functions#list-and-get-data-of-all-art-meshes-in-model)
 + [Move Model](https://github.com/mlo40/VsPyYt/wiki/functions#move-model)
 + [Change Model Color](https://github.com/mlo40/VsPyYt/wiki/functions#change-model-color)
-+ [Get scene lighting overlay color](https://github.com/mlo40/VsPyYt/wiki/functions#change-model-color)
-+ [Check if face is detected](https://github.com/mlo40/VsPyYt/wiki/functions#change-model-color)
-+ [Get Expression State](https://github.com/mlo40/VsPyYt/wiki/functions#change-model-color)
-+ [Asking user to select ArtMeshes](https://github.com/mlo40/VsPyYt/wiki/functions#change-model-color)
++ [Check if face is detected](https://github.com/mlo40/VsPyYt/wiki/functions#check-if-face-is-detected)
++ [Asking user to select ArtMeshes](https://github.com/mlo40/VsPyYt/wiki/functions#asking-user-to-select-artmeshes)
 + [Request execution of hotkeys](https://github.com/mlo40/VsPyYt/wiki/functions#change-model-color)
-+ [Set Expression State](https://github.com/mlo40/VsPyYt/wiki/functions#change-model-color)
-+ [Load Item](https://github.com/mlo40/VsPyYt/wiki/functions#change-model-color)
-+ [Remove Item](https://github.com/mlo40/VsPyYt/wiki/functions#change-model-color)
-+ [Get Item list](https://github.com/mlo40/VsPyYt/wiki/functions#change-model-color)
-+ [Move Item](https://github.com/mlo40/VsPyYt/wiki/functions#change-model-color)
++ [Set Expression State](https://github.com/mlo40/VsPyYt/wiki/functions#set-expresion-state)
++ [Load Item](https://github.com/mlo40/VsPyYt/wiki/functions#load-item)
++ [Remove Item](https://github.com/mlo40/VsPyYt/wiki/functions#remove-item)
++ [Control Item and Item Animation](https://github.com/mlo40/VsPyYt/wiki/functions#control-item-and-item-animation)
++ [Move Item](https://github.com/mlo40/VsPyYt/wiki/functions#move-item)
 
-# get token and authenticate with token
+# Get token and authenticate with token
 `token(websocket) and authen(websocket,authtoken)`<br/>
 The function returns a token when called.
 Data the function handles [page](https://github.com/DenchiSoft/VTubeStudio#authentication)<br/>
@@ -33,12 +34,12 @@ authtoken = await token(websocket)#gets token
 authen(websocket,authtoken)#uses token to authenticate session
 ```
 
-# get tracking parameters
+# Get tracking parameters
 `gettrackparam(websocket)`<br/>
 I have not used this parameter, so I do not have an example.
 Data the function handles [page](https://github.com/DenchiSoft/VTubeStudio#requesting-list-of-available-tracking-parameters)<br/>
 
-# get current models information
+# Get current models information
 `getmd(websocket)`<br/>
 You can use the code below to get specific data about the model.
 Data the function handles [page](https://github.com/DenchiSoft/VTubeStudio#getting-the-currently-loaded-model)<br/>
@@ -48,7 +49,7 @@ model1id = model1["data"]["modelID"]#note this can also be used in the other fuc
 print(model1id)
 ```
 
-# get statistics of vtube studio
+# Get statistics of vtube studio
 `getstat(websocket)`<br/>
 You can use getstat to get statistics about your VTube Studio session, for example, uptime (how long the program has been running).
 The data that the function handles can be found on this [page](https://github.com/DenchiSoft/VTubeStudio#getting-current-vts-statistics)<br/>
@@ -179,7 +180,7 @@ data the function handles [page](https://github.com/DenchiSoft/VTubeStudio#movin
 await mdmv(websocket,0.2,False,0.1,0.1,300,-22.5)
 ```
 
-# loaditem
+# Load Item
 `loaditem(websocket,fileName,X,Y,Size,Rotation,fadeTime0-2,order/layer,failIfOrderTaken,smoothing,censored,flipped,locked,unloadWhenPluginDisconnects)`<br/>
 Data the function handles [page](https://github.com/DenchiSoft/VTubeStudio#loading-item-into-the-scene)
 ```
