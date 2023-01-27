@@ -136,6 +136,14 @@ Data the function handles [page](https://github.com/DenchiSoft/VTubeStudio#reque
 ExpresState(websocket,"ligma.json",True)
 ```
 
+# Request execution of hotkeys
+`ExHotkey(websocket,hotkeyid,itemInstanceID)`<br/>
+Executes hotkeys.
+Data the function handles [page](https://github.com/DenchiSoft/VTubeStudio#requesting-execution-of-hotkeys)
+```
+ExHotkey(websocket,5675uj643,"")
+```
+
 # change current model
 `mdch(websocket,modelid)`
 This function loads a new model when called. Note that you need to get an ID first using [getmd](https://github.com/mlo40/VsPyYt/wiki#get-current-models-information) or [listvtsmodel](https://github.com/mlo40/VsPyYt/wiki#list-models)<br/>
