@@ -16,4 +16,5 @@ to add a command place it in a new line
 !rainbow = rainbow(websocket)
 !wanko = mdch(websocket,'62d3ac625f5644708a623fde122930dc')
 ```
-this will automatically work next time you run the program also the commands are python functions all available functions can be found [here](https://github.com/mlo40/VsPyYt/wiki/functions)
+this will automatically work next time you run the program also the commands are python functions.
+All available functions can be found [here](https://github.com/mlo40/VsPyYt/wiki/functions)
