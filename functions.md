@@ -98,15 +98,17 @@ print(await getloc(websocket))
 `getexstate(websocket,expressionfile,detail)`<br/>
 Data the function handles [page](https://github.com/DenchiSoft/VTubeStudio#requesting-current-expression-state-list)
 ```
-await getexstate(websocket,"mycooolexp.json",true)
+print(await getexstate(websocket,"mycooolexp.json",true))
 ```
 
 # Get Item list
 `getitem(websocket,includeAvailableSpots,includeItemInstancesInScene,includeAvailableItemFiles,onlyItemsWithFileName,onlyItemsWithInstanceID)`<br/>
 Data the function handles [page](https://github.com/DenchiSoft/VTubeStudio#requesting-list-of-available-items-or-items-in-scene)
 ```
+print(await getitem(websocket,False,False,True,"",""))
+or
 payload1 = [itemname,item2name]
-payload2 = [itemid,itemid2]
+payload2 = [instanceid,instanceid]
 getitem(websocket,False,False,True,payload1,payload2)
 ```
 
@@ -114,7 +116,7 @@ getitem(websocket,False,False,True,payload1,payload2)
 `facecheck(websocket)`<br/>
 Data the function handles [page](https://github.com/DenchiSoft/VTubeStudio#checking-if-face-is-currently-found-by-tracker)
 ```
-await facecheck(websocket)
+print(await facecheck(websocket))
 ```
 
 # list models
