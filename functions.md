@@ -18,7 +18,7 @@ List of functions:
 + [Change Model Color](https://github.com/mlo40/VsPyYt/wiki/functions#change-model-color)
 + [Check if face is detected](https://github.com/mlo40/VsPyYt/wiki/functions#check-if-face-is-detected)
 + [Asking user to select ArtMeshes](https://github.com/mlo40/VsPyYt/wiki/functions#asking-user-to-select-artmeshes)
-+ [Request execution of hotkeys](https://github.com/mlo40/VsPyYt/wiki/functions#change-model-color)
++ [Request execution of hotkeys](https://github.com/mlo40/VsPyYt/wiki/functions#request-execution-of-hotkeys)
 + [Set Expression State](https://github.com/mlo40/VsPyYt/wiki/functions#set-expresion-state)
 + [Load Item](https://github.com/mlo40/VsPyYt/wiki/functions#load-item)
 + [Remove Item](https://github.com/mlo40/VsPyYt/wiki/functions#remove-item)
