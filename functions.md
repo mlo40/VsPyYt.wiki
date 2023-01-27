@@ -13,6 +13,16 @@ List of functions:
 + [List all Current Model Art Mesh data](https://github.com/mlo40/VsPyYt/wiki/functions#list-and-get-data-of-all-art-meshes-in-model)
 + [Move Model](https://github.com/mlo40/VsPyYt/wiki/functions#move-model)
 + [Change Model Color](https://github.com/mlo40/VsPyYt/wiki/functions#change-model-color)
++ [Get scene lighting overlay color](https://github.com/mlo40/VsPyYt/wiki/functions#change-model-color)
++ [Check if face is detected](https://github.com/mlo40/VsPyYt/wiki/functions#change-model-color)
++ [Get Expression State](https://github.com/mlo40/VsPyYt/wiki/functions#change-model-color)
++ [Asking user to select ArtMeshes](https://github.com/mlo40/VsPyYt/wiki/functions#change-model-color)
++ [Request execution of hotkeys](https://github.com/mlo40/VsPyYt/wiki/functions#change-model-color)
++ [Set Expression State](https://github.com/mlo40/VsPyYt/wiki/functions#change-model-color)
++ [Load Item](https://github.com/mlo40/VsPyYt/wiki/functions#change-model-color)
++ [Remove Item](https://github.com/mlo40/VsPyYt/wiki/functions#change-model-color)
++ [Get Item list](https://github.com/mlo40/VsPyYt/wiki/functions#change-model-color)
++ [Move Item](https://github.com/mlo40/VsPyYt/wiki/functions#change-model-color)
 
 # get token and authenticate with token
 `token(websocket) and authen(websocket,authtoken)`<br/>
@@ -75,6 +85,37 @@ print(models)
 I have not used this parameter, so I do not have an example. 
 The data that the function handles can be found on this [page](https://github.com/DenchiSoft/VTubeStudio#requesting-list-of-hotkeys-available-in-current-or-other-vts-model)<br/>
 
+# Get scene lighting overlay color
+`getloc(websocket)`<br/>
+Returns scene color information
+Data the function handles [page](https://github.com/DenchiSoft/VTubeStudio#getting-scene-lighting-overlay-color))<br/
+```
+print(await getloc(websocket))
+```
+
+# Get Expression State
+`getexstate(websocket,expressionfile,detail)`<br/>
+Data the function handles [page](https://github.com/DenchiSoft/VTubeStudio#requesting-current-expression-state-list)
+```
+await getexstate(websocket,"mycooolexp.json",true)
+```
+
+# Get Item list
+`getitem(websocket,includeAvailableSpots,includeItemInstancesInScene,includeAvailableItemFiles,onlyItemsWithFileName,onlyItemsWithInstanceID)`<br/>
+Data the function handles [page](https://github.com/DenchiSoft/VTubeStudio#requesting-list-of-available-items-or-items-in-scene)
+```
+payload1 = [itemname,item2name]
+payload2 = [itemid,itemid2]
+getitem(websocket,False,False,True,payload1,payload2)
+```
+
+# Check if face is detected
+`facecheck(websocket)`<br/>
+Data the function handles [page](https://github.com/DenchiSoft/VTubeStudio#checking-if-face-is-currently-found-by-tracker)
+```
+await facecheck(websocket)
+```
+
 # list models
 `listvtsmodel(websocket)`<br/>
 If you use this function, the console will print out data about all models loaded in VTube Studio. You can also use the code below to get specific data. 
@@ -85,6 +126,13 @@ num = md['data']['numberOfModels']
 for i in range(num):
     print(md['data']['availableModels'][i]['modelName'])
     print(md["data"]["availableModels"][i]["modelID"])
+```
+
+# Set Expresion State
+`ExpresState(websocket,expressionFile,state)`<br/>
+Data the function handles [page](https://github.com/DenchiSoft/VTubeStudio#requesting-activation-or-deactivation-of-expressions)
+```
+ExpresState(websocket,"ligma.json",True)
 ```
 
 # change current model
@@ -112,12 +160,86 @@ print(artMeshNames)
 print(artMeshTags)
 ```
 
+# Asking user to select ArtMeshes
+`AskMeshSelect(websocket,textOverride,helpOverride,requestedArtMeshCount,activeArtMeshes)`<br/>
+The function shows pop up text.
+Data the function handles [page](https://github.com/DenchiSoft/VTubeStudio#asking-user-to-select-artmeshes)
+```
+AskMeshSelect(websocket,"This text is shown over the ArtMesh selection list.","This text is shown when the user presses the ? button.",5,"artmesh")
+or
+payload = [artmesh,armesh2]
+AskMeshSelect(websocket,"This text is shown over the ArtMesh selection list.","This text is shown when the user presses the ? button.",5,payload)
+```
+
 # move model
 `mdmv(websocket,time,revelance,xp,yp,rot,size)`<br/>
 this function moves the currently loaded model<br/>
 data the function handles [page](https://github.com/DenchiSoft/VTubeStudio#moving-the-currently-loaded-vts-model)<br/>
 ```
 await mdmv(websocket,0.2,False,0.1,0.1,300,-22.5)
+```
+
+# loaditem
+`loaditem(websocket,fileName,X,Y,Size,Rotation,fadeTime0-2,order/layer,failIfOrderTaken,smoothing,censored,flipped,locked,unloadWhenPluginDisconnects)`<br/>
+Data the function handles [page](https://github.com/DenchiSoft/VTubeStudio#loading-item-into-the-scene)
+```
+await loaditem(websocket,"b_woozy (@denchisoft).png",0,0,0,0,0.5,4,0,False,False,False,False,True)
+```
+
+# Remove Item
+`rmitem(websocket,unloadAllInScene,unloadAllLoadedByThisPlugin,allowUnloadingItemsLoadedByUserOrOtherPlugins,instanceIDs,fileNames)`<br/>
+removes items from scene, can deleat multiple at once
+Data the function handles [page](https://github.com/DenchiSoft/VTubeStudio#removing-item-from-the-scene)
+```
+await rmitem(websocket,False,False,True,itemid,"b_woozy (@denchisoft).png")
+or for multiple
+
+payload1 = [itemid,itemid2]
+payload2 = [itemname,item2name]
+await rmitem(websocket,False,False,True,payload1,payload2)
+```
+
+# Control Item and Item Animation
+`conitem(websocket,itemInstanceID,FPS,frame,brightness,ALPHA,setAutoStopFrames,autoStopFrames,setAnimationPlayState,animationPlayState)`<br/>
+Data the function handles [page](https://github.com/DenchiSoft/VTubeStudio#controling-items-and-item-animations)
+```
+conitem(websocket,itemid,12,3,1,1,True,[0, 7, 26],True,True)
+```
+
+# Move Item
+`mvitem(websocket,itemarray)`<br/>
+mv item passes on a array, due to this you can actually move multiple items at the same time.
+Data the function handles [page](https://github.com/DenchiSoft/VTubeStudio#moving-items-in-the-scene)
+```
+payload = [
+    {
+    "itemInstanceID": itemid,
+    "timeInSeconds": 1,
+    "fadeMode": "easeOut",
+    "positionX": 0.2,
+    "positionY": -0.8,
+    "size": 0.6,
+    "rotation": 180,
+    "order": -1000,
+    "setFlip": True,
+    "flip": False,
+    "userCanStop": True
+    },
+    {
+	"itemInstanceID": item2id,
+	"timeInSeconds": 0.5,
+	"fadeMode": "zip",
+	"positionX": 1,
+	"positionY": 1,
+	"size": 0.3,
+	"rotation": 0,
+	"order": 25,
+	"setFlip": False,
+	"flip": False,
+	"userCanStop": False
+	}
+    ]
+await mvitem(websocket,payload)
 ```
 
 # change model color
